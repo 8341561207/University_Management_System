@@ -1,0 +1,56 @@
+q1: python is pure object oriented programming language or not?
+a: NO, both procedural and object oriented
+q2: python is case sensitive nor not?
+a: YES
+q3: python is platform independent or not?
+a: YES, same code on windows /linux/mac because of bytecode 
+python compiler & PVM are different for platforms but bytecode is same
+all PVMs understands bytecode
+c,c++ is platform dependent
+
+source code-->python compiler-->byte code-->python virtual machine(interpreter)-->low level language
+
+q4: python is compiler or interpreter?
+a: both
+
+q5: in which language python is develop?
+CPython: clanguage
+Jpython: java language
+pypy : python
+iron python:c#
+micro python : c language
+
+# swap numbers:
+a,b=10,20
+a,b=b,a
+# temp var:
+temp=a
+a=b
+b=temp
+# fastest way:
+a,b=10,20
+a=a^b
+b=a^b
+a=a^b
+print(a,b)
+
+bitwise operators(&,|,~,^,<<,>>)
+100*64(64 cpu cycles)slower==>100<<6(one cpu cycle)faster
+even number of ones output is 0 else 1 for xor operation
+a=123456
+b=654321
+c=123456
+a^b^c
+same will be canceled out then unique will be answer else 0
+
+a&1===a%==1
+a=10
+a&1 is even beacuase least significant number is 0 in a and & with 1 gives 0 so even but if its 1 LSB then result will have lsb 1 so odd number like 11 & 1
+
+~10=-11
+~-10=+9
+a<<b=a*2^b
+a>>b=a/2^b
+
+** ,not ,unary operation follow right to left precendence
+
